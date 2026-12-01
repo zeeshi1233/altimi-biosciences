@@ -26,7 +26,7 @@ export const TopBar: React.FC = () => {
       transition={{ duration: 0.25, ease: "easeInOut" }}
       className="hidden md:block overflow-hidden bg-ink text-slate-300 text-xs border-b border-white/10"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-between">
+      <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-between">
         {/* Left: Contact Info & Hours */}
         <div className="flex items-center gap-6">
           <a

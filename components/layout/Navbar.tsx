@@ -104,7 +104,7 @@ export const Navbar: React.FC = () => {
         initial={prefersReduced ? false : { opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-        className="relative max-w-7xl mx-auto px-4 sm:px-6 py-2 flex items-center justify-between rounded-2xl"
+        className="relative max-w-[1600px] mx-auto px-4 sm:px-6 py-2 flex items-center justify-between rounded-2xl"
       >
         {/* Frosted glassmorphism layer kept separate so fixed mega-menu keeps viewport positioning */}
         <div

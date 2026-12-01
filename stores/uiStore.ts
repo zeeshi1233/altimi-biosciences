@@ -27,7 +27,6 @@ interface UIStoreState {
 export const useUIStore = create<UIStoreState>((set) => ({
   activeDropdown: null,
   setActiveDropdown: (dropdown) => set({ activeDropdown: dropdown }),
-
   mobileMenuOpen: false,
   setMobileMenuOpen: (open) => set({ mobileMenuOpen: open }),
 
@@ -38,6 +37,7 @@ export const useUIStore = create<UIStoreState>((set) => ({
     subject: "",
     message: "",
   },
+
   setContactFormField: (field, value) =>
     set((state) => ({
       contactForm: {
@@ -45,6 +45,7 @@ export const useUIStore = create<UIStoreState>((set) => ({
         [field]: value,
       },
     })),
+
   setAllContactFields: (data) =>
     set((state) => ({
       contactForm: {
@@ -52,10 +53,13 @@ export const useUIStore = create<UIStoreState>((set) => ({
         ...data,
       },
     })),
-  submitRequested: 0,
-  triggerContactSubmit: () =>
+  
+    submitRequested: 0,
+  
+    triggerContactSubmit: () =>
     set((state) => ({ submitRequested: state.submitRequested + 1 })),
-  resetContactForm: () =>
+  
+    resetContactForm: () =>
     set({
       contactForm: {
         fullName: "",
@@ -65,5 +69,6 @@ export const useUIStore = create<UIStoreState>((set) => ({
         message: "",
       },
     }),
-}));
+
+  }));
 

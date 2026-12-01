@@ -18,7 +18,7 @@ export const ContactMapCommandCenter: React.FC = () => {
   const companyAddress =
     "Altimi Biosciences Private Limited, R39+HR6, Khalid Commercial Area Phase 7 Ext, Karachi, Pakistan";
 
-  const handleCopyAddress = () => {
+  const handleCopyAddress = () => {  
     if (typeof navigator !== "undefined" && navigator.clipboard) {
       navigator.clipboard.writeText(companyAddress);
       setCopied(true);

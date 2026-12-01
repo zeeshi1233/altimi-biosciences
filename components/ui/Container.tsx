@@ -15,8 +15,8 @@ export const Container: React.FC<ContainerProps> = ({
 }) => {
   const sizeClasses = {
     sm: "max-w-4xl",
-    default: "max-w-7xl",
-    lg: "max-w-[1400px]",
+    default: "max-w-[1600px]",
+    lg: "max-w-[1720px]",
     full: "max-w-full",
   };
 

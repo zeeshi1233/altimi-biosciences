@@ -203,7 +203,7 @@ export const HeroSlider: React.FC = () => {
       {/* Subtle clinical grid texture */}
       <div className="absolute inset-0 bg-grid-pattern opacity-10 pointer-events-none z-0" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10 py-6">
+      <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10 py-6">
         <AnimatePresence mode="wait">
           <motion.div
             key={slide.id}
