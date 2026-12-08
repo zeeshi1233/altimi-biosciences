@@ -190,10 +190,10 @@ export default function GenericProductDetailPage({ params }: Props) {
                   <span>Karachi Healthcare Hotline:</span>
                 </div>
                 <a
-                  href="tel:+922135344476"
+                  href="tel:+923459333359"
                   className="font-bold text-primary hover:underline"
                 >
-                  +92 21 35344476
+                  +92 345 9333359
                 </a>
               </div>
             </div>

@@ -99,10 +99,10 @@ export const ContactSection: React.FC = () => {
                       Our institutional sales specialists and biomedical coordinators are ready to assist.
                     </p>
                     <a
-                      href="tel:+922135344476"
+                      href="tel:+923459333359"
                       className="text-lg sm:text-xl font-black font-heading text-primary hover:text-primary-dark transition-colors inline-block"
                     >
-                      +92 21 35344476
+                      +92 345 9333359
                     </a>
                   </div>
                 </div>
@@ -127,7 +127,7 @@ export const ContactSection: React.FC = () => {
                       Make an effective chat with us. Contact us on the given number for rapid quotes and urgent consumable dispatches.
                     </p>
                     <a
-                      href="https://wa.me/922135344476?text=Hello%20Altimi%20Biosciences,%20I%20would%20like%20to%20inquire%20about%20your%20medical%20products."
+                      href="https://wa.me/923459333359?text=Hello%20Altimi%20Biosciences,%20I%20would%20like%20to%20inquire%20about%20your%20medical%20products."
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-secondary text-white text-xs font-bold shadow-md hover:bg-secondary-dark transition-colors"
@@ -155,9 +155,19 @@ export const ContactSection: React.FC = () => {
                   <span>Sunday:</span>
                   <span className="font-semibold text-rose-500">Closed (On-Call ER Available)</span>
                 </div>
-                <div className="flex items-center gap-2 pt-2 border-t border-slate-100 text-muted">
-                  <Mail className="w-4 h-4 text-primary" />
-                  <span>info@altimibiosciences.com</span>
+                <div className="flex flex-col gap-1.5 pt-2 border-t border-slate-100 text-muted">
+                  <div className="flex items-center gap-2">
+                    <Mail className="w-4 h-4 text-primary shrink-0" />
+                    <a href="mailto:info@altimibiosciences.com" className="hover:text-primary transition-colors">
+                      info@altimibiosciences.com
+                    </a>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <Mail className="w-4 h-4 text-primary shrink-0" />
+                    <a href="mailto:hina@altimibioscienes.com" className="hover:text-primary transition-colors">
+                      hina@altimibioscienes.com
+                    </a>
+                  </div>
                 </div>
               </div>
             </Reveal>

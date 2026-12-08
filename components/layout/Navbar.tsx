@@ -511,10 +511,10 @@ export const Navbar: React.FC = () => {
               <div className="text-center text-xs text-muted">
                 Need urgent assistance? Call{" "}
                 <a
-                  href="tel:+922135344476"
+                  href="tel:+923459333359"
                   className="font-bold text-ink hover:text-primary"
                 >
-                  +92 21 35344476
+                  +92 345 9333359
                 </a>
               </div>
             </div>

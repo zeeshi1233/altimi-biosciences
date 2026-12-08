@@ -53,7 +53,7 @@ export const faqs: FAQItem[] = [
   {
     category: "Products & Warranty",
     question: "How can my healthcare facility request a formal quotation or tender documentation?",
-    answer: "You can submit an inquiry directly through our online quote builder, contact our sales department at +92 21 35344476, or email tender specifications to info@altimibiosciences.com. Our institutional sales team typically provides formal commercial proposals within 24 hours."
+    answer: "You can submit an inquiry directly through our online quote builder, contact our sales department at +92 345 9333359, or email tender specifications to info@altimibiosciences.com or hina@altimibioscienes.com. Our institutional sales team typically provides formal commercial proposals within 24 hours."
   }
 ];
 

@@ -79,7 +79,7 @@ const organizationSchema = {
   "logo": "https://altimibiosciences.com/logo.png",
   "image": "https://altimibiosciences.com/images/about/lab-machines.jpg",
   "description": "Authorized distributor of clinical chemistry analyzers, medical devices, vaccines, and hospital supplies in Pakistan.",
-  "telephone": "+92 21 35344476",
+  "telephone": "+92 345 9333359",
   "email": "info@altimibiosciences.com",
   "address": {
     "@type": "PostalAddress",

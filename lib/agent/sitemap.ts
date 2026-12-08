@@ -18,8 +18,8 @@ export interface NavigationMenu {
 export const SITE_METADATA = {
   company: "Altimi Biosciences Private Limited",
   location: "Karachi Central Healthcare Complex, Sindh, Pakistan",
-  phone: "+92 21 35344476",
-  email: "info@altimibiosciences.com",
+  phone: "+92 345 9333359",
+  email: "info@altimibiosciences.com, hina@altimibioscienes.com",
   workingHours: "Monday to Saturday: 10:00 AM – 6:00 PM PST",
   tagline: "Leading Distributor of Clinical Chemistry Analyzers, Medical Devices & Hospital Supplies in Pakistan",
 };

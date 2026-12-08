@@ -115,8 +115,8 @@ export const ContactMapCommandCenter: React.FC = () => {
               <Phone className="w-4 h-4 text-secondary shrink-0 mt-0.5" />
               <span>
                 <strong className="text-white block font-semibold">Phone:</strong>
-                <a href="tel:+922135344476" className="text-slate-300 hover:text-white transition-colors">
-                  +92 21 35344476
+                <a href="tel:+923459333359" className="text-slate-300 hover:text-white transition-colors">
+                  +92 345 9333359
                 </a>
               </span>
             </div>
@@ -124,8 +124,11 @@ export const ContactMapCommandCenter: React.FC = () => {
               <Mail className="w-4 h-4 text-secondary shrink-0 mt-0.5" />
               <span>
                 <strong className="text-white block font-semibold">Email:</strong>
-                <a href="mailto:info@altimibiosciences.com" className="text-slate-300 hover:text-white transition-colors">
+                <a href="mailto:info@altimibiosciences.com" className="block text-slate-300 hover:text-white transition-colors">
                   info@altimibiosciences.com
+                </a>
+                <a href="mailto:hina@altimibioscienes.com" className="block text-slate-300 hover:text-white transition-colors mt-0.5">
+                  hina@altimibioscienes.com
                 </a>
               </span>
             </div>

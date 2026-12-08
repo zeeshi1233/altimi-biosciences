@@ -15,25 +15,25 @@ const departments = [
   {
     name: "Institutional Sales & Diagnostics",
     email: "sales@altimibiosciences.com",
-    phone: "+92 21 35344476 (Ext. 101)",
+    phone: "+92 345 9333359 (Ext. 101)",
     desc: "Inquiries regarding Randox RX Modena, RX Imola, and hospital chemistry instrumentation.",
   },
   {
     name: "Biomedical Engineering & Support",
     email: "support@altimibiosciences.com",
-    phone: "+92 21 35344476 (Ext. 104)",
+    phone: "+92 345 9333359 (Ext. 104)",
     desc: "Preventive maintenance, 24/7 emergency repair SLA, and certified OEM spare parts.",
   },
   {
     name: "Tenders & Public Health Procurement",
     email: "tenders@altimibiosciences.com",
-    phone: "+92 21 35344476 (Ext. 108)",
+    phone: "+92 345 9333359 (Ext. 108)",
     desc: "Government tenders, military medical procurement, and NGO health program supplies.",
   },
   {
     name: "Cold-Chain Logistics & Dispatch",
     email: "logistics@altimibiosciences.com",
-    phone: "+92 21 35344476 (Ext. 102)",
+    phone: "+92 345 9333359 (Ext. 102)",
     desc: "Delivery tracking, temperature sensor records, and urgent dispatch coordination.",
   },
 ];

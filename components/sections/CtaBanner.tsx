@@ -65,12 +65,12 @@ export const CtaBanner: React.FC = () => {
                 Contact Us Now
               </Button>
               <Button
-                href="tel:+922135344476"
+                href="tel:+923459333359"
                 variant="glass"
                 size="lg"
                 leftIcon={<Phone className="w-4 h-4 text-secondary" />}
               >
-                +92 21 35344476
+                +92 345 9333359
               </Button>
             </div>
           </Reveal>

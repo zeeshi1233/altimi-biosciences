@@ -172,9 +172,14 @@ export default function MediaPage() {
               For official press kits, executive commentary, high-res logos, or interviews regarding diagnostic trends in Pakistan, reach out to our communications team.
             </p>
           </div>
-          <Button href="mailto:info@altimibiosciences.com" variant="primary" size="md">
-            info@altimibiosciences.com
-          </Button>
+          <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0">
+            <Button href="mailto:info@altimibiosciences.com" variant="primary" size="md">
+              info@altimibiosciences.com
+            </Button>
+            <Button href="mailto:hina@altimibioscienes.com" variant="outline" size="md" className="border-white/30 text-white hover:bg-white/10">
+              hina@altimibioscienes.com
+            </Button>
+          </div>
         </div>
       </Container>
     </div>

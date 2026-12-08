@@ -30,11 +30,11 @@ export const TopBar: React.FC = () => {
         {/* Left: Contact Info & Hours */}
         <div className="flex items-center gap-6">
           <a
-            href="tel:+922135344476"
+            href="tel:+923459333359"
             className="flex items-center gap-1.5 hover:text-white transition-colors"
           >
             <Phone className="w-3.5 h-3.5 text-secondary" />
-            <span>+92 21 35344476</span>
+            <span>+92 345 9333359</span>
           </a>
           <a
             href="mailto:info@altimibiosciences.com"

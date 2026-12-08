@@ -610,12 +610,12 @@ export default function DistributionPage() {
               Contact Logistics Team
             </Button>
             <Button
-              href="tel:+922135344476"
+              href="tel:+923459333359"
               variant="outline"
               size="lg"
               className="w-full sm:w-auto justify-center border-white/30 text-white hover:bg-white/10"
             >
-              Call: +92 21 35344476
+              Call: +92 345 9333359
             </Button>
           </div>
         </div>

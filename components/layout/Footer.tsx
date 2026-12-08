@@ -45,13 +45,13 @@ export const Footer: React.FC = () => {
 
             <div className="space-y-3 text-sm">
               <a
-                href="tel:+922135344476"
+                href="tel:+923459333359"
                 className="flex items-center gap-3 text-slate-300 hover:text-white transition-colors group"
               >
                 <div className="w-8 h-8 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-secondary group-hover:bg-primary group-hover:text-white transition-colors">
                   <Phone className="w-4 h-4" />
                 </div>
-                <span className="font-semibold">+92 21 35344476</span>
+                <span className="font-semibold">+92 345 9333359</span>
               </a>
 
               <a
@@ -62,6 +62,16 @@ export const Footer: React.FC = () => {
                   <Mail className="w-4 h-4" />
                 </div>
                 <span>info@altimibiosciences.com</span>
+              </a>
+
+              <a
+                href="mailto:hina@altimibioscienes.com"
+                className="flex items-center gap-3 text-slate-300 hover:text-white transition-colors group"
+              >
+                <div className="w-8 h-8 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-secondary group-hover:bg-primary group-hover:text-white transition-colors">
+                  <Mail className="w-4 h-4" />
+                </div>
+                <span>hina@altimibioscienes.com</span>
               </a>
 
               <div className="flex items-start gap-3 text-slate-300">
