@@ -339,6 +339,17 @@ export const Navbar: React.FC = () => {
                                     Powder-free gamma-sterilized surgical gloves
                                   </div>
                                 </Link>
+                                <Link
+                                  href="/products/biomax-latex-gloves"
+                                  className="nav-dropdown-link block p-2.5 rounded-xl group"
+                                >
+                                  <div className="font-semibold text-sm text-ink group-hover:text-primary group-focus-visible:text-primary">
+                                    Biomax Latex Gloves
+                                  </div>
+                                  <div className="text-xs text-muted line-clamp-1">
+                                    Powder-free latex examination gloves in multiple sizes
+                                  </div>
+                                </Link>
                               </div>
                             </div>
 

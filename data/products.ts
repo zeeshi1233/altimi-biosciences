@@ -735,9 +735,43 @@ export const products: Product[] = [
       { label: "Category", value: "Surgical Supplies" },
       { label: "Material", value: "Natural Rubber Latex (Powder Free)" },
       { label: "Sterilization", value: "Gamma Irradiation" },
+      { label: "Available Sizes", value: "5.5 (XS), 6.0 (S), 6.5 (S-M), 7.0 (M), 7.5 (M-L/L), 8.0 (L), 8.5 (XL), 9.0 (XXL)" },
       { label: "Packaging", value: "1 Pair Sterile Peel-Pouch (Left & Right)" }
     ],
     certifications: ["ISO 13485", "EN 455 Compliant", "DRAP Registered"],
+    featured: false
+  },
+  {
+    id: "biomax-latex-gloves",
+    slug: "biomax-latex-gloves",
+    name: "Biomax Latex Gloves",
+    category: "surgical-supplies",
+    categoryName: "Surgical Supplies",
+    brand: "Biomax",
+    country: "China",
+    modelCode: "BMX-LATEX",
+    badge: "Powder Free",
+    subtitle: "Powder-free natural latex examination gloves available in multiple sizes",
+    shortDescription:
+      "Biomax powder-free natural latex examination gloves offering reliable barrier protection and tactile sensitivity for clinical and examination use.",
+    fullDescription:
+      "Biomax powder-free natural latex examination gloves are designed for clinical examinations and general medical use. Available in Small, Medium, Large, and XLarge sizes, these gloves provide consistent fit, tactile sensitivity, and reliable barrier protection. Registered under Altimi Biosciences Pvt Ltd.",
+    image: "/images/products/latex-gloves-bio-max.png",
+    features: [
+      "Powder-free natural latex construction",
+      "Available in Small, Medium, Large, and XLarge sizes",
+      "Reliable barrier protection for clinical examinations",
+      "Tactile sensitivity for precise handling",
+      "Ambidextrous fit with beaded cuff"
+    ],
+    specifications: [
+      { label: "Manufacturer", value: "Biomax" },
+      { label: "Category", value: "Surgical Supplies" },
+      { label: "Material", value: "Natural Rubber Latex (Powder Free)" },
+      { label: "Available Sizes", value: "Small, Medium, Large, XLarge" },
+      { label: "Packaging", value: "Box of 100 gloves" }
+    ],
+    certifications: ["ISO 13485", "DRAP Registered"],
     featured: false
   }
 ];

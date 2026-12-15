@@ -133,4 +133,16 @@ export const brochures: Brochure[] = [
     downloadUrl: "/brochurs/Bevass.pdf",
     coverImage: "/brochurs/Bevass.png",
   },
+  {
+    id: "biomax-latex-gloves",
+    title: "Biomax Latex Gloves Product Brochure",
+    category: "Surgical Supplies",
+    brand: "Biomax",
+    size: "2.5 MB",
+    fileFormat: "PDF",
+    pages: 4,
+    description: "Biomax powder-free natural latex examination gloves product brochure covering available sizes (Small, Medium, Large, XLarge), material specifications, and usage guidelines.",
+    downloadUrl: "/brochurs/Biomax Brochure.pdf",
+    coverImage: "/brochurs/biomax-cover.png",
+  },
 ];
