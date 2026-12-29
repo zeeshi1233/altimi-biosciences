@@ -449,6 +449,83 @@ export default function LeadershipPage() {
             </div>
           </div>
         </Reveal>
+
+        {/* ========================================================================= */}
+        {/* LEADER 4: HINA (HEAD OF BUSINESS DEVELOPMENT | HR & ADMINISTRATION) */}
+        {/* ========================================================================= */}
+        <Reveal direction="up" delay={0.3}>
+          <div className="glass-card p-8 sm:p-12 rounded-3xl bg-white border border-slate-200/90 shadow-xl mb-16 relative overflow-hidden">
+            <div className="absolute top-0 left-0 w-80 h-80 bg-secondary/5 rounded-br-full pointer-events-none" />
+
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+              {/* Bio Details Column (8 cols) */}
+              <div className="lg:col-span-8 space-y-5 order-2 lg:order-1">
+                <div>
+                  <div className="flex flex-wrap items-center gap-2 mb-2">
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-secondary/10 text-secondary-dark border border-secondary/20">
+                      Business Development, HR &amp; Administration
+                    </span>
+                    <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 border border-slate-200">
+                      House of Altimi
+                    </span>
+                  </div>
+                  <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black font-heading text-ink mt-1">
+                    Hina
+                  </h2>
+                  <p className="text-sm sm:text-base font-bold text-secondary-dark mt-1">
+                    Head of Business Development | HR &amp; Administration — House of Altimi
+                  </p>
+                </div>
+
+                <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+                  As <strong className="text-ink font-bold">Head of Business Development | HR &amp; Administration</strong> at <strong className="text-primary font-bold">House of Altimi</strong>, Hina leads commercial growth strategy alongside people operations and corporate administration, aligning institutional partnerships with high-performing internal teams.
+                </p>
+
+                <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+                  She drives new market expansion, hospital and laboratory client acquisition, and strategic stakeholder engagement while overseeing end-to-end human resource management, talent development, administrative governance, and day-to-day operational excellence across the organization.
+                </p>
+
+                <div className="p-5 rounded-2xl bg-surface border border-slate-200/80 space-y-3">
+                  <h4 className="text-xs font-bold text-ink flex items-center gap-2">
+                    <Briefcase className="w-4 h-4 text-primary" />
+                    <span>Core Leadership &amp; Operational Portfolios</span>
+                  </h4>
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-700 font-medium">
+                    <li className="flex items-center gap-2">
+                      <CheckCircle2 className="w-4 h-4 text-secondary shrink-0" />
+                      <span>Strategic Business Development &amp; Growth</span>
+                    </li>
+                    <li className="flex items-center gap-2">
+                      <CheckCircle2 className="w-4 h-4 text-secondary shrink-0" />
+                      <span>Human Resources &amp; Talent Management</span>
+                    </li>
+                    <li className="flex items-center gap-2">
+                      <CheckCircle2 className="w-4 h-4 text-secondary shrink-0" />
+                      <span>Corporate Administration &amp; Governance</span>
+                    </li>
+                    <li className="flex items-center gap-2">
+                      <CheckCircle2 className="w-4 h-4 text-secondary shrink-0" />
+                      <span>Institutional Client &amp; Partner Relations</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              {/* Photo Column (4 cols) */}
+              <div className="lg:col-span-4 flex flex-col items-center text-center order-1 lg:order-2">
+                <div className="relative w-64 h-80 sm:w-72 sm:h-96 rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-slate-100 group">
+                  <Image
+                    src="/images/leadership/hina.jpg"
+                    alt="Hina - Head of Business Development | HR & Administration, House of Altimi"
+                    fill
+                    sizes="(max-width: 768px) 280px, 320px"
+                    className="object-cover object-top"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </Reveal>
       </Container>
 
       {/* ========================================================================= */}
